@@ -1,0 +1,1682 @@
+{
+  "가고일": {
+    "attack": 7,
+    "cost": 2,
+    "hp": 26,
+    "matches": [
+      {
+        "actions": 3,
+        "damage": 18,
+        "enemies": [
+          "기사"
+        ],
+        "enemy_hp": [
+          0
+        ],
+        "result": "승리",
+        "soldier_hp": 14
+      },
+      {
+        "actions": 2,
+        "damage": 8,
+        "enemies": [
+          "도적"
+        ],
+        "enemy_hp": [
+          0
+        ],
+        "result": "승리",
+        "soldier_hp": 15
+      },
+      {
+        "actions": 6,
+        "damage": 42,
+        "enemies": [
+          "방패병"
+        ],
+        "enemy_hp": [
+          0
+        ],
+        "result": "승리",
+        "soldier_hp": 6
+      },
+      {
+        "actions": 4,
+        "damage": 28,
+        "enemies": [
+          "언데드 사냥꾼"
+        ],
+        "enemy_hp": [
+          6
+        ],
+        "result": "패배",
+        "soldier_hp": 0
+      },
+      {
+        "actions": 5,
+        "damage": 35,
+        "enemies": [
+          "기사",
+          "회복술사"
+        ],
+        "enemy_hp": [
+          3,
+          10
+        ],
+        "result": "패배",
+        "soldier_hp": 0
+      },
+      {
+        "actions": 7,
+        "damage": 49,
+        "enemies": [
+          "방패병",
+          "회복술사"
+        ],
+        "enemy_hp": [
+          23,
+          10
+        ],
+        "result": "패배",
+        "soldier_hp": 0
+      }
+    ],
+    "rarity": "일반"
+  },
+  "고블린": {
+    "attack": 3,
+    "cost": 1,
+    "hp": 14,
+    "matches": [
+      {
+        "actions": 3,
+        "damage": 9,
+        "enemies": [
+          "기사"
+        ],
+        "enemy_hp": [
+          9
+        ],
+        "result": "패배",
+        "soldier_hp": 0
+      },
+      {
+        "actions": 2,
+        "damage": 6,
+        "enemies": [
+          "도적"
+        ],
+        "enemy_hp": [
+          2
+        ],
+        "result": "패배",
+        "soldier_hp": 0
+      },
+      {
+        "actions": 4,
+        "damage": 12,
+        "enemies": [
+          "방패병"
+        ],
+        "enemy_hp": [
+          30
+        ],
+        "result": "패배",
+        "soldier_hp": 0
+      },
+      {
+        "actions": 2,
+        "damage": 6,
+        "enemies": [
+          "언데드 사냥꾼"
+        ],
+        "enemy_hp": [
+          28
+        ],
+        "result": "패배",
+        "soldier_hp": 0
+      },
+      {
+        "actions": 3,
+        "damage": 9,
+        "enemies": [
+          "기사",
+          "회복술사"
+        ],
+        "enemy_hp": [
+          15,
+          10
+        ],
+        "result": "패배",
+        "soldier_hp": 0
+      },
+      {
+        "actions": 4,
+        "damage": 12,
+        "enemies": [
+          "방패병",
+          "회복술사"
+        ],
+        "enemy_hp": [
+          39,
+          10
+        ],
+        "result": "패배",
+        "soldier_hp": 0
+      }
+    ],
+    "rarity": "미정"
+  },
+  "고블린 궁수": {
+    "attack": 6,
+    "cost": 1,
+    "hp": 8,
+    "matches": [
+      {
+        "actions": 2,
+        "damage": 12,
+        "enemies": [
+          "기사"
+        ],
+        "enemy_hp": [
+          6
+        ],
+        "result": "패배",
+        "soldier_hp": 0
+      },
+      {
+        "actions": 1,
+        "damage": 6,
+        "enemies": [
+          "도적"
+        ],
+        "enemy_hp": [
+          2
+        ],
+        "result": "패배",
+        "soldier_hp": 0
+      },
+      {
+        "actions": 2,
+        "damage": 12,
+        "enemies": [
+          "방패병"
+        ],
+        "enemy_hp": [
+          30
+        ],
+        "result": "패배",
+        "soldier_hp": 0
+      },
+      {
+        "actions": 1,
+        "damage": 6,
+        "enemies": [
+          "언데드 사냥꾼"
+        ],
+        "enemy_hp": [
+          28
+        ],
+        "result": "패배",
+        "soldier_hp": 0
+      },
+      {
+        "actions": 2,
+        "damage": 12,
+        "enemies": [
+          "기사",
+          "회복술사"
+        ],
+        "enemy_hp": [
+          11,
+          10
+        ],
+        "result": "패배",
+        "soldier_hp": 0
+      },
+      {
+        "actions": 2,
+        "damage": 12,
+        "enemies": [
+          "방패병",
+          "회복술사"
+        ],
+        "enemy_hp": [
+          35,
+          10
+        ],
+        "result": "패배",
+        "soldier_hp": 0
+      }
+    ],
+    "rarity": "미정"
+  },
+  "녹티스": {
+    "attack": 8,
+    "cost": 2,
+    "hp": 20,
+    "matches": [
+      {
+        "actions": 3,
+        "damage": 18,
+        "enemies": [
+          "기사"
+        ],
+        "enemy_hp": [
+          0
+        ],
+        "result": "승리",
+        "soldier_hp": 14
+      },
+      {
+        "actions": 1,
+        "damage": 8,
+        "enemies": [
+          "도적"
+        ],
+        "enemy_hp": [
+          0
+        ],
+        "result": "승리",
+        "soldier_hp": 20
+      },
+      {
+        "actions": 6,
+        "damage": 42,
+        "enemies": [
+          "방패병"
+        ],
+        "enemy_hp": [
+          0
+        ],
+        "result": "승리",
+        "soldier_hp": 15
+      },
+      {
+        "actions": 4,
+        "damage": 32,
+        "enemies": [
+          "언데드 사냥꾼"
+        ],
+        "enemy_hp": [
+          2
+        ],
+        "result": "패배",
+        "soldier_hp": 0
+      },
+      {
+        "actions": 5,
+        "damage": 38,
+        "enemies": [
+          "기사",
+          "회복술사"
+        ],
+        "enemy_hp": [
+          0,
+          10
+        ],
+        "result": "패배",
+        "soldier_hp": 0
+      },
+      {
+        "actions": 13,
+        "damage": 102,
+        "enemies": [
+          "방패병",
+          "회복술사"
+        ],
+        "enemy_hp": [
+          0,
+          10
+        ],
+        "result": "패배",
+        "soldier_hp": 0
+      }
+    ],
+    "rarity": "미정"
+  },
+  "동굴박쥐": {
+    "attack": 5,
+    "cost": 1,
+    "hp": 5,
+    "matches": [
+      {
+        "actions": 1,
+        "damage": 5,
+        "enemies": [
+          "기사"
+        ],
+        "enemy_hp": [
+          13
+        ],
+        "result": "패배",
+        "soldier_hp": 0
+      },
+      {
+        "actions": 1,
+        "damage": 5,
+        "enemies": [
+          "도적"
+        ],
+        "enemy_hp": [
+          3
+        ],
+        "result": "패배",
+        "soldier_hp": 0
+      },
+      {
+        "actions": 2,
+        "damage": 10,
+        "enemies": [
+          "방패병"
+        ],
+        "enemy_hp": [
+          32
+        ],
+        "result": "패배",
+        "soldier_hp": 0
+      },
+      {
+        "actions": 1,
+        "damage": 5,
+        "enemies": [
+          "언데드 사냥꾼"
+        ],
+        "enemy_hp": [
+          29
+        ],
+        "result": "패배",
+        "soldier_hp": 0
+      },
+      {
+        "actions": 1,
+        "damage": 5,
+        "enemies": [
+          "기사",
+          "회복술사"
+        ],
+        "enemy_hp": [
+          13,
+          10
+        ],
+        "result": "패배",
+        "soldier_hp": 0
+      },
+      {
+        "actions": 2,
+        "damage": 10,
+        "enemies": [
+          "방패병",
+          "회복술사"
+        ],
+        "enemy_hp": [
+          37,
+          10
+        ],
+        "result": "패배",
+        "soldier_hp": 0
+      }
+    ],
+    "rarity": "일반"
+  },
+  "드래곤": {
+    "attack": 12,
+    "cost": 3,
+    "hp": 30,
+    "matches": [
+      {
+        "actions": 2,
+        "damage": 18,
+        "enemies": [
+          "기사"
+        ],
+        "enemy_hp": [
+          0
+        ],
+        "result": "승리",
+        "soldier_hp": 24
+      },
+      {
+        "actions": 1,
+        "damage": 8,
+        "enemies": [
+          "도적"
+        ],
+        "enemy_hp": [
+          0
+        ],
+        "result": "승리",
+        "soldier_hp": 30
+      },
+      {
+        "actions": 4,
+        "damage": 42,
+        "enemies": [
+          "방패병"
+        ],
+        "enemy_hp": [
+          0
+        ],
+        "result": "승리",
+        "soldier_hp": 18
+      },
+      {
+        "actions": 3,
+        "damage": 34,
+        "enemies": [
+          "언데드 사냥꾼"
+        ],
+        "enemy_hp": [
+          0
+        ],
+        "result": "승리",
+        "soldier_hp": 14
+      },
+      {
+        "actions": 2,
+        "damage": 28,
+        "enemies": [
+          "기사",
+          "회복술사"
+        ],
+        "enemy_hp": [
+          0,
+          0
+        ],
+        "result": "승리",
+        "soldier_hp": 24
+      },
+      {
+        "actions": 4,
+        "damage": 52,
+        "enemies": [
+          "방패병",
+          "회복술사"
+        ],
+        "enemy_hp": [
+          0,
+          0
+        ],
+        "result": "승리",
+        "soldier_hp": 18
+      }
+    ],
+    "rarity": "특급"
+  },
+  "마법사": {
+    "attack": 4,
+    "cost": 2,
+    "hp": 14,
+    "matches": [
+      {
+        "actions": 3,
+        "damage": 12,
+        "enemies": [
+          "기사"
+        ],
+        "enemy_hp": [
+          6
+        ],
+        "result": "패배",
+        "soldier_hp": 0
+      },
+      {
+        "actions": 2,
+        "damage": 8,
+        "enemies": [
+          "도적"
+        ],
+        "enemy_hp": [
+          0
+        ],
+        "result": "승리",
+        "soldier_hp": 3
+      },
+      {
+        "actions": 4,
+        "damage": 16,
+        "enemies": [
+          "방패병"
+        ],
+        "enemy_hp": [
+          26
+        ],
+        "result": "패배",
+        "soldier_hp": 0
+      },
+      {
+        "actions": 2,
+        "damage": 8,
+        "enemies": [
+          "언데드 사냥꾼"
+        ],
+        "enemy_hp": [
+          26
+        ],
+        "result": "패배",
+        "soldier_hp": 0
+      },
+      {
+        "actions": 3,
+        "damage": 22,
+        "enemies": [
+          "기사",
+          "회복술사"
+        ],
+        "enemy_hp": [
+          14,
+          0
+        ],
+        "result": "패배",
+        "soldier_hp": 0
+      },
+      {
+        "actions": 4,
+        "damage": 26,
+        "enemies": [
+          "방패병",
+          "회복술사"
+        ],
+        "enemy_hp": [
+          34,
+          0
+        ],
+        "result": "패배",
+        "soldier_hp": 0
+      }
+    ],
+    "rarity": "미정"
+  },
+  "모험가": {
+    "attack": 5,
+    "cost": 1,
+    "hp": 15,
+    "matches": [
+      {
+        "actions": 3,
+        "damage": 15,
+        "enemies": [
+          "기사"
+        ],
+        "enemy_hp": [
+          3
+        ],
+        "result": "패배",
+        "soldier_hp": 0
+      },
+      {
+        "actions": 2,
+        "damage": 8,
+        "enemies": [
+          "도적"
+        ],
+        "enemy_hp": [
+          0
+        ],
+        "result": "승리",
+        "soldier_hp": 4
+      },
+      {
+        "actions": 4,
+        "damage": 20,
+        "enemies": [
+          "방패병"
+        ],
+        "enemy_hp": [
+          22
+        ],
+        "result": "패배",
+        "soldier_hp": 0
+      },
+      {
+        "actions": 2,
+        "damage": 10,
+        "enemies": [
+          "언데드 사냥꾼"
+        ],
+        "enemy_hp": [
+          24
+        ],
+        "result": "패배",
+        "soldier_hp": 0
+      },
+      {
+        "actions": 3,
+        "damage": 15,
+        "enemies": [
+          "기사",
+          "회복술사"
+        ],
+        "enemy_hp": [
+          13,
+          10
+        ],
+        "result": "패배",
+        "soldier_hp": 0
+      },
+      {
+        "actions": 4,
+        "damage": 20,
+        "enemies": [
+          "방패병",
+          "회복술사"
+        ],
+        "enemy_hp": [
+          37,
+          10
+        ],
+        "result": "패배",
+        "soldier_hp": 0
+      }
+    ],
+    "rarity": "특급"
+  },
+  "사령술사": {
+    "attack": 5,
+    "cost": 6,
+    "hp": 25,
+    "matches": [
+      {
+        "actions": 4,
+        "damage": 18,
+        "enemies": [
+          "기사"
+        ],
+        "enemy_hp": [
+          0
+        ],
+        "result": "승리",
+        "soldier_hp": 7
+      },
+      {
+        "actions": 2,
+        "damage": 8,
+        "enemies": [
+          "도적"
+        ],
+        "enemy_hp": [
+          0
+        ],
+        "result": "승리",
+        "soldier_hp": 14
+      },
+      {
+        "actions": 7,
+        "damage": 35,
+        "enemies": [
+          "방패병"
+        ],
+        "enemy_hp": [
+          7
+        ],
+        "result": "패배",
+        "soldier_hp": 0
+      },
+      {
+        "actions": 4,
+        "damage": 20,
+        "enemies": [
+          "언데드 사냥꾼"
+        ],
+        "enemy_hp": [
+          14
+        ],
+        "result": "패배",
+        "soldier_hp": 0
+      },
+      {
+        "actions": 5,
+        "damage": 33,
+        "enemies": [
+          "기사",
+          "회복술사"
+        ],
+        "enemy_hp": [
+          0,
+          0
+        ],
+        "result": "승리",
+        "soldier_hp": 1
+      },
+      {
+        "actions": 7,
+        "damage": 45,
+        "enemies": [
+          "방패병",
+          "회복술사"
+        ],
+        "enemy_hp": [
+          12,
+          0
+        ],
+        "result": "패배",
+        "soldier_hp": 0
+      }
+    ],
+    "rarity": "상급"
+  },
+  "서큐버스": {
+    "attack": 8,
+    "cost": 2,
+    "hp": 15,
+    "matches": [
+      {
+        "actions": 3,
+        "damage": 18,
+        "enemies": [
+          "기사"
+        ],
+        "enemy_hp": [
+          0
+        ],
+        "result": "승리",
+        "soldier_hp": 3
+      },
+      {
+        "actions": 1,
+        "damage": 8,
+        "enemies": [
+          "도적"
+        ],
+        "enemy_hp": [
+          0
+        ],
+        "result": "승리",
+        "soldier_hp": 15
+      },
+      {
+        "actions": 4,
+        "damage": 32,
+        "enemies": [
+          "방패병"
+        ],
+        "enemy_hp": [
+          10
+        ],
+        "result": "패배",
+        "soldier_hp": 0
+      },
+      {
+        "actions": 2,
+        "damage": 16,
+        "enemies": [
+          "언데드 사냥꾼"
+        ],
+        "enemy_hp": [
+          18
+        ],
+        "result": "패배",
+        "soldier_hp": 0
+      },
+      {
+        "actions": 1,
+        "damage": 8,
+        "enemies": [
+          "기사",
+          "회복술사"
+        ],
+        "enemy_hp": [
+          2,
+          18
+        ],
+        "result": "패배",
+        "soldier_hp": 0
+      },
+      {
+        "actions": 2,
+        "damage": 16,
+        "enemies": [
+          "방패병",
+          "회복술사"
+        ],
+        "enemy_hp": [
+          34,
+          2
+        ],
+        "result": "패배",
+        "soldier_hp": 0
+      }
+    ],
+    "rarity": "상급"
+  },
+  "스켈레톤": {
+    "attack": 8,
+    "cost": 2,
+    "hp": 10,
+    "matches": [
+      {
+        "actions": 2,
+        "damage": 16,
+        "enemies": [
+          "기사"
+        ],
+        "enemy_hp": [
+          2
+        ],
+        "result": "패배",
+        "soldier_hp": 0
+      },
+      {
+        "actions": 1,
+        "damage": 8,
+        "enemies": [
+          "도적"
+        ],
+        "enemy_hp": [
+          0
+        ],
+        "result": "승리",
+        "soldier_hp": 10
+      },
+      {
+        "actions": 3,
+        "damage": 24,
+        "enemies": [
+          "방패병"
+        ],
+        "enemy_hp": [
+          18
+        ],
+        "result": "패배",
+        "soldier_hp": 0
+      },
+      {
+        "actions": 2,
+        "damage": 16,
+        "enemies": [
+          "언데드 사냥꾼"
+        ],
+        "enemy_hp": [
+          18
+        ],
+        "result": "패배",
+        "soldier_hp": 0
+      },
+      {
+        "actions": 2,
+        "damage": 16,
+        "enemies": [
+          "기사",
+          "회복술사"
+        ],
+        "enemy_hp": [
+          7,
+          10
+        ],
+        "result": "패배",
+        "soldier_hp": 0
+      },
+      {
+        "actions": 3,
+        "damage": 24,
+        "enemies": [
+          "방패병",
+          "회복술사"
+        ],
+        "enemy_hp": [
+          28,
+          10
+        ],
+        "result": "패배",
+        "soldier_hp": 0
+      }
+    ],
+    "rarity": "상급"
+  },
+  "슬라임": {
+    "attack": 5,
+    "cost": 1,
+    "hp": 13,
+    "matches": [
+      {
+        "actions": 3,
+        "damage": 15,
+        "enemies": [
+          "기사"
+        ],
+        "enemy_hp": [
+          3
+        ],
+        "result": "패배",
+        "soldier_hp": 0
+      },
+      {
+        "actions": 2,
+        "damage": 8,
+        "enemies": [
+          "도적"
+        ],
+        "enemy_hp": [
+          0
+        ],
+        "result": "승리",
+        "soldier_hp": 2
+      },
+      {
+        "actions": 4,
+        "damage": 20,
+        "enemies": [
+          "방패병"
+        ],
+        "enemy_hp": [
+          22
+        ],
+        "result": "패배",
+        "soldier_hp": 0
+      },
+      {
+        "actions": 2,
+        "damage": 10,
+        "enemies": [
+          "언데드 사냥꾼"
+        ],
+        "enemy_hp": [
+          24
+        ],
+        "result": "패배",
+        "soldier_hp": 0
+      },
+      {
+        "actions": 3,
+        "damage": 15,
+        "enemies": [
+          "기사",
+          "회복술사"
+        ],
+        "enemy_hp": [
+          13,
+          10
+        ],
+        "result": "패배",
+        "soldier_hp": 0
+      },
+      {
+        "actions": 4,
+        "damage": 20,
+        "enemies": [
+          "방패병",
+          "회복술사"
+        ],
+        "enemy_hp": [
+          37,
+          10
+        ],
+        "result": "패배",
+        "soldier_hp": 0
+      }
+    ],
+    "rarity": "상급"
+  },
+  "아라크네": {
+    "attack": 11,
+    "cost": 2,
+    "hp": 25,
+    "matches": [
+      {
+        "actions": 2,
+        "damage": 18,
+        "enemies": [
+          "기사"
+        ],
+        "enemy_hp": [
+          0
+        ],
+        "result": "승리",
+        "soldier_hp": 19
+      },
+      {
+        "actions": 1,
+        "damage": 8,
+        "enemies": [
+          "도적"
+        ],
+        "enemy_hp": [
+          0
+        ],
+        "result": "승리",
+        "soldier_hp": 25
+      },
+      {
+        "actions": 4,
+        "damage": 42,
+        "enemies": [
+          "방패병"
+        ],
+        "enemy_hp": [
+          0
+        ],
+        "result": "승리",
+        "soldier_hp": 13
+      },
+      {
+        "actions": 4,
+        "damage": 34,
+        "enemies": [
+          "언데드 사냥꾼"
+        ],
+        "enemy_hp": [
+          0
+        ],
+        "result": "승리",
+        "soldier_hp": 1
+      },
+      {
+        "actions": 3,
+        "damage": 28,
+        "enemies": [
+          "기사",
+          "회복술사"
+        ],
+        "enemy_hp": [
+          0,
+          0
+        ],
+        "result": "승리",
+        "soldier_hp": 13
+      },
+      {
+        "actions": 5,
+        "damage": 52,
+        "enemies": [
+          "방패병",
+          "회복술사"
+        ],
+        "enemy_hp": [
+          0,
+          0
+        ],
+        "result": "승리",
+        "soldier_hp": 9
+      }
+    ],
+    "rarity": "상급"
+  },
+  "언데드 골렘": {
+    "attack": 4,
+    "cost": 3,
+    "hp": 30,
+    "matches": [
+      {
+        "actions": 5,
+        "damage": 18,
+        "enemies": [
+          "기사"
+        ],
+        "enemy_hp": [
+          0
+        ],
+        "result": "승리",
+        "soldier_hp": 6
+      },
+      {
+        "actions": 2,
+        "damage": 8,
+        "enemies": [
+          "도적"
+        ],
+        "enemy_hp": [
+          0
+        ],
+        "result": "승리",
+        "soldier_hp": 19
+      },
+      {
+        "actions": 8,
+        "damage": 32,
+        "enemies": [
+          "방패병"
+        ],
+        "enemy_hp": [
+          10
+        ],
+        "result": "패배",
+        "soldier_hp": 0
+      },
+      {
+        "actions": 4,
+        "damage": 16,
+        "enemies": [
+          "언데드 사냥꾼"
+        ],
+        "enemy_hp": [
+          18
+        ],
+        "result": "패배",
+        "soldier_hp": 0
+      },
+      {
+        "actions": 5,
+        "damage": 20,
+        "enemies": [
+          "기사",
+          "회복술사"
+        ],
+        "enemy_hp": [
+          14,
+          10
+        ],
+        "result": "패배",
+        "soldier_hp": 0
+      },
+      {
+        "actions": 8,
+        "damage": 32,
+        "enemies": [
+          "방패병",
+          "회복술사"
+        ],
+        "enemy_hp": [
+          38,
+          10
+        ],
+        "result": "패배",
+        "soldier_hp": 0
+      }
+    ],
+    "rarity": "미정"
+  },
+  "오크": {
+    "attack": 5,
+    "cost": 2,
+    "hp": 30,
+    "matches": [
+      {
+        "actions": 4,
+        "damage": 18,
+        "enemies": [
+          "기사"
+        ],
+        "enemy_hp": [
+          0
+        ],
+        "result": "승리",
+        "soldier_hp": 12
+      },
+      {
+        "actions": 2,
+        "damage": 8,
+        "enemies": [
+          "도적"
+        ],
+        "enemy_hp": [
+          0
+        ],
+        "result": "승리",
+        "soldier_hp": 19
+      },
+      {
+        "actions": 8,
+        "damage": 40,
+        "enemies": [
+          "방패병"
+        ],
+        "enemy_hp": [
+          2
+        ],
+        "result": "패배",
+        "soldier_hp": 0
+      },
+      {
+        "actions": 4,
+        "damage": 20,
+        "enemies": [
+          "언데드 사냥꾼"
+        ],
+        "enemy_hp": [
+          14
+        ],
+        "result": "패배",
+        "soldier_hp": 0
+      },
+      {
+        "actions": 5,
+        "damage": 25,
+        "enemies": [
+          "기사",
+          "회복술사"
+        ],
+        "enemy_hp": [
+          13,
+          10
+        ],
+        "result": "패배",
+        "soldier_hp": 0
+      },
+      {
+        "actions": 8,
+        "damage": 40,
+        "enemies": [
+          "방패병",
+          "회복술사"
+        ],
+        "enemy_hp": [
+          37,
+          10
+        ],
+        "result": "패배",
+        "soldier_hp": 0
+      }
+    ],
+    "rarity": "일반"
+  },
+  "용인전사": {
+    "attack": 5,
+    "cost": 1,
+    "hp": 15,
+    "matches": [
+      {
+        "actions": 3,
+        "damage": 15,
+        "enemies": [
+          "기사"
+        ],
+        "enemy_hp": [
+          3
+        ],
+        "result": "패배",
+        "soldier_hp": 0
+      },
+      {
+        "actions": 2,
+        "damage": 8,
+        "enemies": [
+          "도적"
+        ],
+        "enemy_hp": [
+          0
+        ],
+        "result": "승리",
+        "soldier_hp": 4
+      },
+      {
+        "actions": 4,
+        "damage": 20,
+        "enemies": [
+          "방패병"
+        ],
+        "enemy_hp": [
+          22
+        ],
+        "result": "패배",
+        "soldier_hp": 0
+      },
+      {
+        "actions": 2,
+        "damage": 10,
+        "enemies": [
+          "언데드 사냥꾼"
+        ],
+        "enemy_hp": [
+          24
+        ],
+        "result": "패배",
+        "soldier_hp": 0
+      },
+      {
+        "actions": 3,
+        "damage": 15,
+        "enemies": [
+          "기사",
+          "회복술사"
+        ],
+        "enemy_hp": [
+          13,
+          10
+        ],
+        "result": "패배",
+        "soldier_hp": 0
+      },
+      {
+        "actions": 4,
+        "damage": 20,
+        "enemies": [
+          "방패병",
+          "회복술사"
+        ],
+        "enemy_hp": [
+          37,
+          10
+        ],
+        "result": "패배",
+        "soldier_hp": 0
+      }
+    ],
+    "rarity": "상급"
+  },
+  "임프": {
+    "attack": 3,
+    "cost": 0,
+    "hp": 4,
+    "matches": [
+      {
+        "actions": 1,
+        "damage": 3,
+        "enemies": [
+          "기사"
+        ],
+        "enemy_hp": [
+          15
+        ],
+        "result": "패배",
+        "soldier_hp": 0
+      },
+      {
+        "actions": 1,
+        "damage": 3,
+        "enemies": [
+          "도적"
+        ],
+        "enemy_hp": [
+          5
+        ],
+        "result": "패배",
+        "soldier_hp": 0
+      },
+      {
+        "actions": 1,
+        "damage": 3,
+        "enemies": [
+          "방패병"
+        ],
+        "enemy_hp": [
+          39
+        ],
+        "result": "패배",
+        "soldier_hp": 0
+      },
+      {
+        "actions": 1,
+        "damage": 3,
+        "enemies": [
+          "언데드 사냥꾼"
+        ],
+        "enemy_hp": [
+          31
+        ],
+        "result": "패배",
+        "soldier_hp": 0
+      },
+      {
+        "actions": 1,
+        "damage": 3,
+        "enemies": [
+          "기사",
+          "회복술사"
+        ],
+        "enemy_hp": [
+          15,
+          10
+        ],
+        "result": "패배",
+        "soldier_hp": 0
+      },
+      {
+        "actions": 1,
+        "damage": 3,
+        "enemies": [
+          "방패병",
+          "회복술사"
+        ],
+        "enemy_hp": [
+          39,
+          10
+        ],
+        "result": "패배",
+        "soldier_hp": 0
+      }
+    ],
+    "rarity": "일반"
+  },
+  "코볼트 정비사": {
+    "attack": 3,
+    "cost": 1,
+    "hp": 12,
+    "matches": [
+      {
+        "actions": 2,
+        "damage": 6,
+        "enemies": [
+          "기사"
+        ],
+        "enemy_hp": [
+          12
+        ],
+        "result": "패배",
+        "soldier_hp": 0
+      },
+      {
+        "actions": 2,
+        "damage": 6,
+        "enemies": [
+          "도적"
+        ],
+        "enemy_hp": [
+          2
+        ],
+        "result": "패배",
+        "soldier_hp": 0
+      },
+      {
+        "actions": 3,
+        "damage": 9,
+        "enemies": [
+          "방패병"
+        ],
+        "enemy_hp": [
+          33
+        ],
+        "result": "패배",
+        "soldier_hp": 0
+      },
+      {
+        "actions": 2,
+        "damage": 6,
+        "enemies": [
+          "언데드 사냥꾼"
+        ],
+        "enemy_hp": [
+          28
+        ],
+        "result": "패배",
+        "soldier_hp": 0
+      },
+      {
+        "actions": 2,
+        "damage": 6,
+        "enemies": [
+          "기사",
+          "회복술사"
+        ],
+        "enemy_hp": [
+          15,
+          10
+        ],
+        "result": "패배",
+        "soldier_hp": 0
+      },
+      {
+        "actions": 3,
+        "damage": 9,
+        "enemies": [
+          "방패병",
+          "회복술사"
+        ],
+        "enemy_hp": [
+          39,
+          10
+        ],
+        "result": "패배",
+        "soldier_hp": 0
+      }
+    ],
+    "rarity": "일반"
+  },
+  "포자술사": {
+    "attack": 3,
+    "cost": 1,
+    "hp": 8,
+    "matches": [
+      {
+        "actions": 2,
+        "damage": 6,
+        "enemies": [
+          "기사"
+        ],
+        "enemy_hp": [
+          12
+        ],
+        "result": "패배",
+        "soldier_hp": 0
+      },
+      {
+        "actions": 1,
+        "damage": 3,
+        "enemies": [
+          "도적"
+        ],
+        "enemy_hp": [
+          5
+        ],
+        "result": "패배",
+        "soldier_hp": 0
+      },
+      {
+        "actions": 4,
+        "damage": 12,
+        "enemies": [
+          "방패병"
+        ],
+        "enemy_hp": [
+          30
+        ],
+        "result": "패배",
+        "soldier_hp": 0
+      },
+      {
+        "actions": 2,
+        "damage": 6,
+        "enemies": [
+          "언데드 사냥꾼"
+        ],
+        "enemy_hp": [
+          28
+        ],
+        "result": "패배",
+        "soldier_hp": 0
+      },
+      {
+        "actions": 2,
+        "damage": 6,
+        "enemies": [
+          "기사",
+          "회복술사"
+        ],
+        "enemy_hp": [
+          15,
+          10
+        ],
+        "result": "패배",
+        "soldier_hp": 0
+      },
+      {
+        "actions": 4,
+        "damage": 12,
+        "enemies": [
+          "방패병",
+          "회복술사"
+        ],
+        "enemy_hp": [
+          39,
+          10
+        ],
+        "result": "패배",
+        "soldier_hp": 0
+      }
+    ],
+    "rarity": "상급"
+  },
+  "하피": {
+    "attack": 3,
+    "cost": 1,
+    "hp": 7,
+    "matches": [
+      {
+        "actions": 2,
+        "damage": 6,
+        "enemies": [
+          "기사"
+        ],
+        "enemy_hp": [
+          12
+        ],
+        "result": "패배",
+        "soldier_hp": 0
+      },
+      {
+        "actions": 1,
+        "damage": 3,
+        "enemies": [
+          "도적"
+        ],
+        "enemy_hp": [
+          5
+        ],
+        "result": "패배",
+        "soldier_hp": 0
+      },
+      {
+        "actions": 2,
+        "damage": 6,
+        "enemies": [
+          "방패병"
+        ],
+        "enemy_hp": [
+          36
+        ],
+        "result": "패배",
+        "soldier_hp": 0
+      },
+      {
+        "actions": 1,
+        "damage": 3,
+        "enemies": [
+          "언데드 사냥꾼"
+        ],
+        "enemy_hp": [
+          31
+        ],
+        "result": "패배",
+        "soldier_hp": 0
+      },
+      {
+        "actions": 1,
+        "damage": 3,
+        "enemies": [
+          "기사",
+          "회복술사"
+        ],
+        "enemy_hp": [
+          18,
+          7
+        ],
+        "result": "패배",
+        "soldier_hp": 0
+      },
+      {
+        "actions": 1,
+        "damage": 3,
+        "enemies": [
+          "방패병",
+          "회복술사"
+        ],
+        "enemy_hp": [
+          42,
+          7
+        ],
+        "result": "패배",
+        "soldier_hp": 0
+      }
+    ],
+    "rarity": "일반"
+  }
+}
