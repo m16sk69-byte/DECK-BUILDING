@@ -17,7 +17,7 @@ func check() -> void:
 	assert(heroes[1].hp == 90 and heroes[1].attack == 60)
 	assert(heroes[2].hp == 50 and heroes[2].attack == 30 and heroes[2].heal_all)
 	assert(heroes[3].hp == 80 and heroes[3].attack == 70 and heroes[3].targeting == "highest_attack")
-	# Heals every living party member, including the saint, without attacking.
+	# Heals other living party members, excluding the saint, without attacking.
 	game._new_game(42)
 	game.card_defs["고블린"].attack = 0
 	var defender := {"name":"고블린", "hp":1, "max_hp":1}
@@ -27,7 +27,7 @@ func check() -> void:
 	var wounded := {"name":"적", "hp":10, "max_hp":100, "attack":1}
 	game.log_lines.clear()
 	await game._fight({"lane":0, "units":[saint, wounded]}, 0)
-	assert(saint.hp == 40 and wounded.hp == 40)
+	assert(saint.hp == 10 and wounded.hp == 40)
 	assert(not game.log_lines.any(func(line): return line.begins_with("성녀 → 고블린")))
 	# A fallen instance returns to its room and original position at full HP.
 	game._new_game(42)

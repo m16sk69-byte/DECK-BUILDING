@@ -45,7 +45,7 @@ const ENEMY_TYPES = {
 	"방패병": {"hp":42, "attack":4, "enemy_cost":2, "targeting":"front", "taunt":true, "description":"각 방 첫 공격에 도발 · 방 전투 동안 자신에게 단일 공격 유도"},
 	"동국의 검사": {"hp":60, "attack":10, "enemy_cost":3, "targeting":"front", "boss_only":true, "attack_count":0, "attack_boost_interval":3, "attack_boost":5, "description":"보스 파티 전용 · 세 번째 공격마다 공격력 +5 후 공격"},
 	"마법사": {"hp":15, "attack":9, "enemy_cost":2, "area_attack":true, "requires_party":true, "min_round":6, "description":"모든 병사 범위 공격 · 6라운드부터 · 혼자 등장 불가"},
-	"회복술사": {"hp":10, "attack":10, "enemy_cost":1, "heal":true, "heal_amount":5, "requires_party":true, "description":"공격 대신 체력이 부족한 아군을 5 회복 · 혼자 등장 불가"},
+	"회복술사": {"hp":10, "attack":10, "enemy_cost":1, "heal":true, "heal_amount":5, "requires_party":true, "description":"다른 아군 1명 5 회복 · 회복 대상이 없으면 선두 10 공격 · 혼자 등장 불가"},
 	"언데드 사냥꾼": {"hp":34, "attack":8, "enemy_cost":2, "targeting":"front", "blocks_revive":true, "description":"살아서 방 통과 시 그 방 전투에서 전사한 #부활 병사의 부활 차단"},
 	"그림자 사수": {"hp":18, "attack":8, "enemy_cost":2, "rear_two":true, "requires_party":true, "min_round":6, "description":"후열 병사 최대 2명에게 각 8 피해 · 6라운드부터 · 혼자 등장 불가"},
 	"피에 굶주린자": {"hp":70, "attack":15, "enemy_cost":4, "targeting":"front", "boss_only":true, "inflicts_bleed":5, "description":"선두 병사 공격 · 공격 시 #출혈5"},
@@ -54,7 +54,7 @@ const ENEMY_TYPES = {
 	"용사": {"hp":90, "attack":60, "boss_only":true, "description":"선두 병사 공격"},
 	"전사": {"hp":100, "attack":50, "boss_only":true, "taunt":true, "description":"각 방 첫 공격에 도발"},
 	"궁수": {"hp":80, "attack":70, "boss_only":true, "targeting":"highest_attack", "description":"공격력이 가장 높은 병사 우선 공격"},
-	"성녀": {"hp":50, "attack":30, "boss_only":true, "heal":true, "heal_all":true, "description":"공격 대신 살아 있는 파티 전체를 30 회복"},
+	"성녀": {"hp":50, "attack":30, "boss_only":true, "heal":true, "heal_all":true, "description":"다른 아군 전체 30 회복 · 회복 대상이 없으면 병사 전체 30 공격"},
 }
 const ENEMY_BUDGETS := [1, 2, 2, 2, 5, 3, 3, 4, 4, 8, 5, 5, 6, 6, 10, 7, 7, 8, 8, 20]
 const BOSS_PARTIES = {5:[["기사", "동국의 검사", "저격수"]], 10:[["피에 굶주린자", "피를 원하는자"]], 15:[["검신 알론드"]], 20:[["전사", "용사", "성녀", "궁수"]]}
@@ -1836,32 +1836,30 @@ func _fight(party: Dictionary, slot: int) -> void:
 					if enemy.attack_count % interval == 0:
 						enemy.attack += enemy.get("attack_boost", 0)
 						_log("%s 공격력 +%d (공격력 %d)" % [enemy.name, enemy.attack_boost, _effective_enemy_attack(enemy)])
-				if enemy.get("heal_all", false):
+				var heals_all: bool = enemy.get("heal_all", false)
+				var is_healer: bool = heals_all or enemy.get("heal", false)
+				var healing_targets: Array = []
+				if is_healer:
 					for friend in _live_enemies(party):
-						var restored: int = 0 if friend.get("heal_blocked", false) else mini(enemy.attack, friend.max_hp - friend.hp)
+						if not is_same(friend, enemy) and friend.hp < friend.get("max_hp", friend.hp) and not friend.get("heal_blocked", false):
+							healing_targets.append(friend)
+				if not healing_targets.is_empty():
+					var selected: Array = healing_targets if heals_all else [healing_targets.front()]
+					for friend in selected:
+						var heal_amount: int = enemy.attack if heals_all else enemy.get("heal_amount", enemy.attack)
+						var restored: int = mini(heal_amount, friend.max_hp - friend.hp)
 						friend.hp += restored
 						_log("%s → %s 체력 %d 회복 (HP %d)" % [enemy.name, friend.name, restored, friend.hp])
-					battle_notice = "%s · 파티 전체 회복" % enemy.name
-				elif enemy.get("heal", false):
-					var injured: Dictionary = {}
-					for friend in _live_enemies(party):
-						if friend.hp < friend.get("max_hp", friend.hp) and not friend.get("heal_blocked", false):
-							injured = friend
-							break
-					if injured.is_empty():
-						_log("%s 치유: 회복할 아군 없음" % enemy.name)
-					else:
-						var restored: int = mini(enemy.get("heal_amount", enemy.attack), injured.max_hp - injured.hp)
-						injured.hp += restored
-						battle_notice = "%s → %s · %d 회복" % [enemy.name, injured.name, restored]
-						_log("%s → %s 체력 %d 회복 (HP %d)" % [enemy.name, injured.name, restored, injured.hp])
+						battle_notice = "%s → %s · %d 회복" % [enemy.name, friend.name, restored]
+					if heals_all: battle_notice = "%s · 파티 전체 회복" % enemy.name
 				else:
+					if is_healer: _log("%s: 회복할 다른 아군 없음 · 공격" % enemy.name)
 					if enemy.get("taunt", false) and not taunters.has(enemy):
 						taunters.append(enemy)
 						_log("%s #도발: 이 방의 병사가 자신을 우선 공격" % enemy.name)
 					if enemy.get("cleanse_every", 0) > 0:
 						enemy["attacks_since_cleanse"] = enemy.get("attacks_since_cleanse", 0) + 1
-					var targets: Array = soldiers.duplicate() if enemy.get("area_attack", false) else (soldiers.slice(maxi(0, soldiers.size() - 2)) if enemy.get("rear_two", false) else [_single_target_soldier(soldiers, enemy.get("targeting", "front"))])
+					var targets: Array = soldiers.duplicate() if heals_all or enemy.get("area_attack", false) else (soldiers.slice(maxi(0, soldiers.size() - 2)) if enemy.get("rear_two", false) else [_single_target_soldier(soldiers, "front" if is_healer else enemy.get("targeting", "front"))])
 					for target in targets:
 						var attack_value := _effective_enemy_attack(enemy)
 						_damage_soldier(target, attack_value, enemy.name, soldiers)

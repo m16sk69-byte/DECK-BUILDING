@@ -66,10 +66,10 @@ func check() -> void:
 	game.lanes[0].rooms[0].append({"name":"포자술사", "hp":1, "max_hp":8})
 	var saint = game._make_enemy("성녀")
 	saint.hp = 10
-	var killer := {"name":"적", "hp":100, "max_hp":100, "attack":5}
+	var killer := {"name":"적", "hp":90, "max_hp":100, "attack":5}
 	game.phase = "웨이브"
 	await game._fight({"lane":0, "units":[saint, killer]}, 0)
-	assert(saint.hp == 40 and saint.attack == 30 and not saint.has("room_attack_down"))
+	assert(saint.hp == 10 and killer.hp == 100 and saint.attack == 30 and not saint.has("room_attack_down"))
 	# Fusion combines the two numeric start-of-combat effects.
 	game._new_game(9)
 	game._add_card("포자술사")

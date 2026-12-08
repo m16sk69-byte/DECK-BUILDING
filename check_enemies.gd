@@ -83,7 +83,7 @@ func check() -> void:
 		game.lanes[0].rooms[room].append({"name":"고블린", "hp":1, "max_hp":1})
 		await game._fight({"lane":0, "units":[shield]}, room)
 	assert(game.log_lines.filter(func(line): return line.contains("#도발")).size() == 2)
-	# Healer restores a wounded ally in front order, never attacks, and cannot exceed max HP.
+	# Healer restores a wounded ally in front order without exceeding max HP.
 	game._new_game(123)
 	var wounded = {"name":"기사", "hp":10, "max_hp":18, "attack":1}
 	var healer = game._make_enemy("회복술사")
@@ -114,14 +114,14 @@ func check() -> void:
 	assert(alond.hp == 194 and not alond.has("poison") and not alond.has("bleed"))
 	assert(alond.attacks_since_cleanse == 0)
 	assert(game.log_lines.filter(func(line): return line.contains("상태 이상 회복")).size() == 2)
-	# Repeated heal-versus-damage loops are reported as stalemates instead of hanging.
+	# A lone injured healer attacks instead of healing itself or stalling.
 	game._new_game(123)
 	game.phase = "웨이브"
 	game.speed = 0.001
 	var self_healer = game._make_enemy("회복술사")
 	game.lanes[0].rooms[0].append({"name":"고블린", "hp":14, "max_hp":14})
 	await game._fight({"lane":0, "units":[self_healer]}, 0)
-	assert(game.phase == "교착" and self_healer.hp == 10)
-	assert(game.log_lines.any(func(line): return line.contains("전투 교착")))
+	assert(game.phase == "웨이브" and self_healer.hp == 4 and game.lanes[0].rooms[0].is_empty())
+	assert(game.log_lines.any(func(line): return line.begins_with("회복술사 → 고블린")))
 	print("CHECK PASSED: enemy formations, taunt, healing, area damage, Alond cleanse and stalemates")
 	quit()
